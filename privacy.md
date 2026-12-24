@@ -1,22 +1,30 @@
 ---
 layout: default
 ---
-# Wrist Tuner Privacy Policy
+# Sidechord Privacy Policy
 
-Effective October 16, 2026.
+Effective December 24, 2026. Sidechord was called Wrist Tuner through version 2.0.1.
 
 ## App data
 
-Wrist Tuner does not collect, store, transmit, sell or share personal information
-or user data. The app does not require an account and contains no advertising,
-analytics or tracking services.
+Sidechord has no account, advertising, analytics or tracking. It does not send
+your data to the developer. Your practice progress, settings and recordings are
+kept on your Apple Watch.
 
 ## Microphone access
 
-The app requests microphone permission to measure the pitch of an instrument.
-Audio is processed in memory on your Apple Watch. It is not recorded, retained
-or sent to the developer or another service. Tap **Stop** to end capture.
-Capture also stops when the app becomes inactive or is interrupted.
+The app uses the microphone to hear your instrument, your voice or your claps.
+The audio is processed on your Watch. The Looper and the tab maker are the only
+parts that keep a recording. The Looper keeps your last loop until you record
+another. The tab maker keeps each take with its tab until you delete it; after
+about two hours of takes, the oldest recordings are removed first. Nothing
+leaves your Watch unless you share it yourself.
+
+## Bluetooth
+
+The DAW remote uses Bluetooth to send MIDI (play, stop, record, notes and tempo)
+to the Mac or iPad you connect. It never sends audio. The app asks for Bluetooth
+the first time you open the DAW remote.
 
 ## Support messages
 
@@ -34,4 +42,4 @@ on GitHub Pages; GitHub's handling of hosting information is described in the
 
 For privacy questions, contact [cam.j.fitzpatrick@outlook.com](mailto:cam.j.fitzpatrick@outlook.com).
 
-[Wrist Tuner support](./)
+[Sidechord support](./)
